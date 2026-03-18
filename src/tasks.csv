@@ -1,0 +1,21 @@
+title,description
+Configurar banco de dados,Configurar conexão com PostgreSQL e criar tabelas iniciais
+Implementar autenticação,Criar sistema de login e registro de usuários
+Desenvolver API de produtos,Criar endpoints CRUD para gerenciamento de produtos
+Criar dashboard administrativo,Desenvolver interface para administradores gerenciarem o sistema
+Implementar sistema de pagamentos,Integrar gateway de pagamento Stripe ou PayPal
+Configurar deploy automático,Configurar CI/CD com GitHub Actions para deploy automático
+Otimizar performance do banco,Criar índices e otimizar queries lentas do banco de dados
+Implementar cache Redis,Adicionar sistema de cache para melhorar performance da aplicação
+Criar testes automatizados,Implementar testes unitários e de integração com Jest
+Configurar monitoramento,Implementar logs e métricas com Winston e Prometheus
+Desenvolver API de relatórios,Criar endpoints para geração de relatórios em PDF e Excel
+Implementar chat em tempo real,Adicionar funcionalidade de chat usando WebSockets
+Criar sistema de notificações,Implementar notificações push e por email
+Configurar backup automático,Configurar rotina de backup automático do banco de dados
+Implementar upload de arquivos,Criar sistema para upload e gerenciamento de arquivos
+Desenvolver API de busca,Implementar busca avançada com Elasticsearch
+Criar documentação da API,Documentar todos os endpoints da API usando Swagger
+Implementar rate limiting,Adicionar controle de taxa de requisições para prevenir spam
+Configurar SSL/HTTPS,Configurar certificados SSL para conexões seguras
+Otimizar frontend,Melhorar performance do frontend com lazy loading e minificação
